@@ -129,7 +129,6 @@ The verification script exercises patient search, profile updates, check-in, que
 ```text
 aluu_ehr/
 ├── README.md
-├── CV_PROJECT_PROFILE.md
 ├── frontend/
 │   ├── src/
 │   │   ├── App.jsx, AuthContext.jsx, api.js
